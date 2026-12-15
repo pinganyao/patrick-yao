@@ -89,7 +89,10 @@
     }
 }
 
-/* Musical Metrics, Choros — monochrome on theme */
+/* Monochrome marks (Musical Metrics, Audio Lab, Choros).
+   Recolor them from this stylesheet. An SVG loaded as <img> is its own
+   document, and mobile browsers ignore prefers-color-scheme inside it,
+   so a mark that tries to turn itself white stays black on a dark page. */
 .project-logo-adaptive {
     filter: brightness(0) invert(1);
 }
